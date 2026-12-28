@@ -1,0 +1,36 @@
+# Hugging Face & Model Weights
+hf_cache/
+*.safetensors
+*.bin
+*.gguf
+*.pt
+*.pth
+
+# Secrets & Environment
+.env
+*.pem
+*.key
+
+# Proprietary EDA / PDK / Simulation Artifacts (Never Commit)
+*.db
+*.lib
+*.ndm
+*.lef
+*.gds
+*.gds2
+*.spef
+*.sdf
+*.vcd
+*.saif
+*.fsdb
+*saed14*
+*synopsys*
+simv*
+csrc/
+*.log
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,10 @@
+torch>=2.1.0
+transformers>=4.51.0
+accelerate
+datasets
+scipy
+numpy
+pandas==2.2.3
+matplotlib
+seaborn
+tqdm

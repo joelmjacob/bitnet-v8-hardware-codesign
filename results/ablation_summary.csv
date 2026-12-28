@@ -1,0 +1,9 @@
+experiment,act_bits,fwht_size,pot_shift,act_thresh,wikitext2_ppl,max_acc_bits,act_zero_sparsity_pct,pre_fwht_kurtosis,post_fwht_kurtosis,shift_exp_range,mean_gamma,eval_sec
+1_Master_BF16_FP16,16,0,False,0,19.9057,,0.0,,,FP32,,37.33
+2_BitNet_W1.58A8_Base,8,0,False,0,19.8934,18.0,13.32,281.14,281.14,"[-13, 4]",12.6636,25.8
+3_W1.58A4_NoFWHT,4,0,False,0,34.5234,14.0,38.9,176.24,176.24,"[-9, 8]",10.8728,26.5
+4_W1.58A4_FWHT16,4,16,False,0,1918.2504,13.0,28.88,154.71,12.96,"[-8, 6]",4.2865,33.58
+5_W1.58A4_FWHT32,4,32,False,0,3665.2148,14.0,27.03,287.14,12.51,"[-9, 6]",3.6152,34.07
+6_W1.58A4_FWHT64,4,64,False,0,9111.2373,14.0,25.73,292.84,8.42,"[-9, 5]",3.3753,34.76
+7_ASIC_FWHT16_PoT,4,16,True,0,4425.6782,13.0,28.88,174.21,14.22,"[-8, 6]",4.0941,33.32
+8_ASIC_Full_SparseT1,4,16,True,1,64269.582,12.0,63.69,57.79,6.85,"[-8, 6]",4.9609,34.29

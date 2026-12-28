@@ -1,0 +1,10 @@
+experiment,act_bits,group_size,scale_mode,act_thresh,wikitext2_ppl,delta_ppl_vs_base,pe_acc_bits,act_zero_pct,joint_zero_skip_pct,shift_exp_range,eval_sec
+V1_A8_PerTok_PoT1,8,PerToken,pot1,0,25.3765,5.4831,19,13.42,50.03,"[-13, 4]",20.62
+V2_A8_PerTok_DualShift,8,PerToken,dual_shift,0,20.1367,0.2433,19,13.45,50.05,"[-13, 4]",22.03
+V3_A8_DualShift_SparseT2,8,PerToken,dual_shift,2,20.4699,0.5765,18,21.34,54.61,"[-13, 4]",23.58
+V4_A6_PerTok_DualShift,6,PerToken,dual_shift,0,20.4936,0.6002,16,19.73,53.68,"[-11, 6]",23.49
+V5_A4_Group128_FP32,4,128,fp32,0,20.6542,0.7608,11,28.31,58.63,"[-11, 8]",26.57
+V6_A4_Group64_FP32,4,64,fp32,0,20.4077,0.5143,10,26.2,57.41,"[-22, 8]",26.23
+V7_A4_Group128_DualShift,4,128,dual_shift,0,20.8956,1.0022,11,28.31,58.63,"[-11, 8]",23.99
+V8_A4_Group64_DualShift,4,64,dual_shift,0,20.424,0.5306,10,26.2,57.41,"[-22, 8]",24.24
+V9_A4_Group64_PoT1,4,64,pot1,0,23.4912,3.5978,10,26.17,57.39,"[-22, 8]",24.16
